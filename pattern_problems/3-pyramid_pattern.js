@@ -1,0 +1,24 @@
+/*3.Print Pyramid Pattern
+Input: Rows = 5
+Output:
+    *
+   ***
+  *****
+ *******
+*********
+*/
+
+const n = 5;
+
+for (let i = 1; i <= n; i++) {
+  let str = "";
+  //spaces
+  for (let j = 1; j <= n - i; j++) {
+    str += " ";
+  }
+  //stars
+  for (let k = 1; k <= 2 * i - 1; k++) {
+    str += "*";
+  }
+  console.log(str);
+}
